@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07090f" />
+  <title>LIPU — Cyberpunk Media & Resource Directory</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-badge">LP</span>
+        <h1 class="brand-title">LIPU</h1>
+      </div>
+      <div class="search-wrap">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search categories, sites, or descriptions..."
+          aria-label="Search LIPU directory"
+          autocomplete="off"
+        />
+        <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="Clear search">×</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="pinnedSection" class="pinned-section hidden">
+      <div class="section-header">
+        <h2 class="section-label">PINNED VAULT</h2>
+        <span id="pinnedCount" class="section-meta">0 SAVED</span>
+      </div>
+      <div id="pinnedGrid" class="pinned-grid"></div>
+    </section>
+
+    <section id="searchResultsSection" class="search-results-section hidden">
+      <div class="section-header">
+        <h2 class="section-label">SEARCH RESULTS</h2>
+        <span id="searchCount" class="section-meta">0 MATCHES</span>
+      </div>
+      <div id="searchResultsList" class="site-list"></div>
+    </section>
+
+    <div id="homeView">
+      <section class="row-block">
+        <div class="section-header">
+          <h2 class="section-label">WATCH</h2>
+        </div>
+        <div id="rowWatch" class="cards-grid cols-4"></div>
+      </section>
+
+      <section class="row-block">
+        <div class="section-header">
+          <h2 class="section-label">PLAYING</h2>
+        </div>
+        <div id="rowPlaying" class="cards-grid cols-2"></div>
+      </section>
+
+      <section class="row-block">
+        <div class="section-header">
+          <h2 class="section-label">BOOKS</h2>
+        </div>
+        <div id="rowBooks" class="cards-grid cols-3"></div>
+      </section>
+
+      <section class="row-block">
+        <div class="section-header">
+          <h2 class="section-label">PREMIUM APPLICATIONS</h2>
+        </div>
+        <div id="rowPremium" class="cards-grid cols-1"></div>
+      </section>
+    </div>
+
+    <section id="categoryView" class="category-view hidden">
+      <div class="category-toolbar">
+        <button id="backBtn" class="back-btn" type="button">← ALL SECTIONS</button>
+        <div class="category-heading">
+          <h2 id="activeCategoryTitle" class="category-title"></h2>
+          <p id="activeCategorySubtitle" class="category-subtitle"></p>
+        </div>
+      </div>
+      <div id="categorySitesList" class="site-list"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

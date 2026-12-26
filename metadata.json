@@ -1,0 +1,6 @@
+{
+  "name": "LIPU",
+  "description": "Dark-mode cyberpunk media and resource directory across 4 structured rows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

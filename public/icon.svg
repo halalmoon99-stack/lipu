@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="lipuGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="100%" stop-color="#3a86ff" />
+    </linearGradient>
+    <radialGradient id="lipuGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#07090f" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#07090f" />
+  <circle cx="256" cy="256" r="220" fill="url(#lipuGlow)" />
+  <rect x="76" y="76" width="360" height="360" rx="84" fill="url(#lipuGrad)" />
+  <!-- Geometric LP Monogram -->
+  <path d="M148 168H188V308H256V344H148V168Z" fill="#07090f" />
+  <path d="M276 168H346C378 168 398 188 398 220C398 252 378 272 346 272H314V344H276V168ZM314 202V238H342C354 238 361 231 361 220C361 209 354 202 342 202H314Z" fill="#07090f" />
+</svg>

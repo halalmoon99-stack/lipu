@@ -1,0 +1,21 @@
+{
+  "name": "LIPU",
+  "short_name": "LIPU",
+  "description": "Dark-mode cyberpunk media and resource directory across 4 structured rows.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
